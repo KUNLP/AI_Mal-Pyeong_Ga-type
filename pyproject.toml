@@ -1,0 +1,13 @@
+[project]
+name = "kcqa-2025"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "accelerate>=1.9.0",
+    "bitsandbytes>=0.46.1",
+    "ruff>=0.12.7",
+    "torch>=2.7.1",
+    "transformers>=4.54.1",
+]
